@@ -1,4 +1,4 @@
-# Resume Starter Pack & Digital Portfolio
+# Digital Portfolio
 
 ### 🔗 View My Digital Portfolio: kidus-yos.netlify.app
 
